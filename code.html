@@ -1,0 +1,405 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>IR Interior Design</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Playfair+Display:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "outline": "#737a67",
+                "background": "#f8fbec",
+                "error-container": "#ffdad6",
+                "surface-container-low": "#f2f5e7",
+                "secondary-container": "#e6e1e1",
+                "surface-bright": "#f8fbec",
+                "tertiary-container": "#b6b2b2",
+                "on-secondary-fixed-variant": "#484646",
+                "tertiary-fixed-dim": "#cac5c6",
+                "on-error": "#ffffff",
+                "surface-container-high": "#e7eadc",
+                "on-tertiary-fixed-variant": "#484647",
+                "on-surface": "#191d14",
+                "on-primary-fixed": "#0f2000",
+                "tertiary": "#605e5e",
+                "surface-container-highest": "#e1e4d6",
+                "tertiary-fixed": "#e6e1e1",
+                "surface-dim": "#d9dbce",
+                "primary-fixed": "#b9f474",
+                "on-background": "#191d14",
+                "secondary": "#605e5e",
+                "accent-yellow": "#FFD54F",
+                "on-secondary-container": "#666464",
+                "warm-cream": "#FDF8F8",
+                "surface-container-lowest": "#ffffff",
+                "surface": "#f8fbec",
+                "surface-container": "#edefe1",
+                "primary-fixed-dim": "#9ed75b",
+                "secondary-fixed-dim": "#c9c6c5",
+                "muted-stone": "#747878",
+                "inverse-primary": "#9ed75b",
+                "inverse-surface": "#2e3228",
+                "surface-variant": "#e1e4d6",
+                "error": "#ba1a1a",
+                "on-primary-container": "#2d4e00",
+                "on-secondary": "#ffffff",
+                "deep-charcoal": "#1C1B1B",
+                "on-tertiary-fixed": "#1c1b1c",
+                "on-tertiary-container": "#464545",
+                "inverse-on-surface": "#eff2e4",
+                "on-surface-variant": "#424939",
+                "surface-tint": "#3e6a00",
+                "outline-variant": "#c2c9b4",
+                "on-primary-fixed-variant": "#2e4f00",
+                "secondary-fixed": "#e6e1e1",
+                "on-tertiary": "#ffffff",
+                "primary": "#3e6a00",
+                "primary-container": "#8bc34a",
+                "on-error-container": "#93000a",
+                "on-primary": "#ffffff",
+                "on-secondary-fixed": "#1c1b1b"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "container-max": "1440px",
+                "section-gap": "120px",
+                "element-gap": "24px",
+                "margin-desktop": "64px",
+                "margin-mobile": "20px",
+                "gutter": "32px"
+        },
+        "fontFamily": {
+                "display-hero": [
+                        "Playfair Display"
+                ],
+                "headline-md": [
+                        "Playfair Display"
+                ],
+                "display-hero-mobile": [
+                        "Playfair Display"
+                ],
+                "nav-link": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "caption": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "label-caps": [
+                        "Inter"
+                ],
+                "headline-lg": [
+                        "Playfair Display"
+                ]
+        },
+        "fontSize": {
+                "display-hero": [
+                        "84px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "1.3",
+                                "fontWeight": "400"
+                        }
+                ],
+                "display-hero-mobile": [
+                        "48px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "400"
+                        }
+                ],
+                "nav-link": [
+                        "13px",
+                        {
+                                "lineHeight": "1.0",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "letterSpacing": "0.02em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "caption": [
+                        "11px",
+                        {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-caps": [
+                        "12px",
+                        {
+                                "lineHeight": "1.0",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .custom-pill {
+            border: 1px solid currentColor;
+            border-radius: 9999px;
+            padding: 0.25em 1em;
+            display: inline-block;
+        }
+        .section-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .section-badge-num {
+            background-color: #8bc34a;
+            color: #ffffff;
+            border-radius: 9999px;
+            padding: 8px 24px;
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            line-height: 1;
+        }
+        .section-divider {
+            height: 1px;
+            width: 100%;
+            background-color: #8bc34a;
+            opacity: 0.4;
+            margin: 48px 0;
+        }
+        .dark-section {
+            background-color: #1C1B1B;
+            color: #ffffff;
+        }
+        .dark-section .section-badge-num {
+            background-color: #8bc34a;
+            color: #1C1B1B;
+        }
+        .dark-section .section-divider {
+            background-color: #FFD54F;
+            opacity: 0.2;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="sticky top-0 w-full z-50 bg-surface-container-lowest border-b border-outline-variant transition-colors duration-300">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="hidden md:flex items-center gap-8">
+<a class="font-nav-link text-nav-link uppercase tracking-widest text-primary font-bold border-b border-primary hover:text-primary-container transition-colors duration-300" href="#">HOME</a>
+<a class="font-nav-link text-nav-link uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">SERVICES</a>
+<a class="font-nav-link text-nav-link uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">PRODUCTS</a>
+</div>
+<a class="flex items-center justify-center" href="#">
+<img alt="IR Interior" class="h-14 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ7sc8tj_d_P1Che4ZRQ2xRHKpxK-UXuCnGnnhEDWBBGw1xwcAH98bS_YYGWzcyjUm0FQXYKzVn21wmxwGOjpyMbve6z9KC24i295VAAq1ukQTehjkQs_3GWHEM976ApWTnV5YW_FxjHPe0NzWmnBYx0A9SdW_T6g7Jdut-p3aHeY_rNyYCKFowbUSK7vd6mMva5hkMdB4vQjpSfQivoU66UPvVSab53YD3WHmwRyw0H4m2ELWpQMkkQfuqWaHbGKaEWk">
+</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-nav-link text-nav-link uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">PORTFOLIO</a>
+<a class="font-nav-link text-nav-link uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">ABOUT</a>
+<a class="bg-primary-container text-on-primary-container font-nav-link text-nav-link uppercase tracking-widest px-8 py-3 rounded-full hover:bg-accent-yellow transition-colors duration-300 scale-95 active:scale-90 transition-transform" href="#">CONTACT US</a>
+</div>
+<!-- Mobile Menu Button -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto h-[921px] min-h-[600px] flex items-center justify-center">
+<div class="absolute inset-0 px-margin-mobile md:px-margin-desktop py-8">
+<div class="w-full h-full relative rounded-none overflow-hidden border-2 border-primary-container/20">
+<img alt="Luxurious modern living room with large sofa, fireplace, and abstract art, styled with deep emerald and charcoal tones." class="w-full h-full object-cover object-center" data-alt="A luxurious modern living room with a large gray sectional sofa, a built-in fireplace, and a striking piece of abstract art above it. The room features high-end finishes, dark charcoal walls contrasting with lighter elements, and carefully placed indoor plants. The lighting is soft and natural, emphasizing the premium quality of the materials and creating an atmosphere of sophisticated, quiet luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbu6vTRi0ldSeHnpjTK-cHZfUhXp5L8Dn6MUdbQS0H0oU-sTjZUGILawYUQBtRxb7lO0PhlOCgzpyAXgzjwUO1XznUDZoIRJfP_wQvveg0mDoiZok3iFKbGO_Gg3DgAf1f-mN11MxtxnTt8oGHcOWAq57sWcgUD-vrVOdRkULG-o86MP3S7JASeQjcHot9nQrN13_MLLSttav-zw7mewrEo7T6mwPQEMEZzghKgvT6gDSWzCBvXVaGiQ">
+<div class="absolute inset-0 bg-deep-charcoal/30"></div>
+</div>
+</div>
+<div class="relative z-10 text-center text-warm-cream px-4">
+<h1 class="font-display-hero-mobile md:font-display-hero text-display-hero-mobile md:text-display-hero drop-shadow-lg">
+                ADD THE GREATEST<br>
+                JOY OF <span class="custom-pill border-accent-yellow text-accent-yellow">LIVING.</span>
+</h1>
+</div>
+</header>
+<!-- Section 01: About -->
+<section class="px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="section-badge mb-12">
+<span class="section-badge-num">01</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">ABOUT OTTO</h2>
+</div>
+<div class="section-divider"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="order-2 md:order-1">
+<img alt="Vibrant interior scene with mustard yellow and teal walls, featuring a blue sofa and modern art." class="w-full h-auto object-cover border border-outline-variant" data-alt="A vibrant and eclectic living room interior featuring a bold two-tone wall painted in warm mustard yellow and deep teal. A stylish mid-century modern blue sofa anchors the space, adorned with textured cushions. Above the sofa hangs abstract framed artwork. The room is styled with unique lighting fixtures and decorative vases, showcasing a dynamic, high-end editorial aesthetic with striking color contrasts." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhTEfoyqXfRMOt1KRBCprT8JmGVo26BWxYQvBDxGd127H2gejxvG_svceo9O4jvhwa7wwmgM3Bh6Rbaii5kiMem28n1sb-Z7TylX7IZ-kPpJfmxOcgn0O3rRZG7r9DJhDU2YZ7dLddnvdIOA4D6FzInky32w7JFKFbY5pmTr2diNoI6ftKxrH9KTDFezNUL8fQjWWXSDe3DrnstbERQ0oZhvOag7Rf2aDN3UAqVKgpYPDh7FjlASY7nw">
+</div>
+<div class="order-1 md:order-2 space-y-8 md:pl-12">
+<p class="font-body-lg text-body-lg text-on-surface-variant uppercase leading-relaxed max-w-md">
+                    AT OTTO, WE OFFER A WIDE RANGE OF INTERIOR DESIGN AND CUSTOM FURNITURE MANUFACTURING SERVICES TO MEET THE NEEDS AND EXPECTATIONS OF OUR CLIENTS.
+                </p>
+<img alt="Elegant living room with a yellow tufted sofa against a deep teal paneled wall." class="w-full h-auto object-cover mt-12 border border-outline-variant" data-alt="An elegant, modern living room setup featuring a luxurious tufted yellow leather sofa positioned against a classic deep teal paneled wall. The space includes a matching yellow armchair, a sleek wooden coffee table, and tall indoor plants adding a touch of greenery. Framed monochromatic artwork hangs on the wall. The lighting is sophisticated, highlighting the rich textures and premium craftsmanship of the furniture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv_VN8RyARQjwqd_1vz7AR0VEvS33Ra10WhAiLCmcMuVEYhXJmt6fItn2Y1lZg3yX5EPyKP8yE2COCnXK_YUn8-S9_OjkM_wHI4rGsZYW8V7hMaYI08mI9wO8icJUB7jX3R4G3OBdIJHzEUlXGWCNHk305pZ410ZHATEwnD4IiWyuM4SCN6lZCg8urpsMoieU_ec0010dtK0i5oikw2-_k1RGmEueUhJBSOXlA-LCyk9v4DMF-nUDQdw">
+</div>
+</div>
+</section>
+<!-- Section 02: Services (Dark Section) -->
+<section class="dark-section py-section-gap px-margin-mobile md:px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="section-badge mb-12">
+<span class="section-badge-num">02</span>
+<h2 class="font-headline-lg text-headline-lg text-warm-cream">OUR SERVICES</h2>
+</div>
+<div class="section-divider"></div>
+<div class="space-y-32">
+<!-- Service 1 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="order-2 md:order-1 space-y-8 md:pr-12">
+<div class="flex items-center gap-4">
+<div class="w-8 h-[2px] bg-accent-yellow"></div>
+<h3 class="font-headline-md text-headline-md text-warm-cream uppercase">INTERIOR<br>DESIGN</h3>
+</div>
+<p class="font-body-md text-body-md text-surface-variant uppercase leading-loose max-w-md">
+                            OUR TEAM OF INTERIOR DESIGN EXPERTS WORKS CLOSELY WITH CLIENTS TO CREATE UNIQUE AND PERSONALIZED LIVING SPACES. WE FOCUS ON FUNCTIONALITY AND AESTHETICS, ENSURING THAT EACH SPACE IS OPTIMALLY DESIGNED TO SUIT OUR CLIENTS' LIFESTYLES AND PREFERENCES.
+                        </p>
+<a class="inline-flex items-center gap-2 border border-primary-container text-primary-container rounded-full px-8 py-3 font-nav-link text-nav-link uppercase hover:bg-primary-container hover:text-deep-charcoal transition-colors duration-300" href="#">
+                            LEARN MORE <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="order-1 md:order-2">
+<img alt="Modern interior design space with pale blue walls and chic shelving." class="w-full h-auto object-cover aspect-square" data-alt="A meticulously designed modern living space featuring a comfortable blue sofa flanked by tall, minimalist black metal shelving units filled with books and decor. The walls are a calming pale blue. Statement black wire pendant lights hang from the ceiling. The setting exudes contemporary elegance and functional design, captured with high-quality, editorial lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABRGsKZHWWCNh4CS3-lui6aWijkgX7rNiQY3mK5mzbOdFZbC4JN3wqYylJxiYR8_SLA7Hto6v-pn5ZO8MRTG8d-pcAoF5DwUZv9BIVxpVjHgf_Xjn9jMEKYuIs1VApBJnJvV4LtLNbwixI6gcpBBN1NTWiUWBXc63YMkfWnuxmORXsxa62gTZgeKjiVSi4UzqqAxBaKKdjIuuzHWuUmox-dwZWCT7lc8GCKASZCepKRun6mib8GKO4MA">
+</div>
+</div>
+<div class="section-divider"></div>
+<!-- Service 2 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="order-1">
+<img alt="Custom furniture setup featuring a white desk and a vibrant yellow chair." class="w-full h-auto object-cover aspect-square" data-alt="A brightly lit interior corner showcasing custom-made furniture. A sleek white vanity desk with wooden legs is paired with a vibrant, comfortable yellow upholstered chair. The wall behind is a warm peach color, decorated with framed botanical prints and a round mirror. The scene highlights bespoke craftsmanship and thoughtful, stylish spatial arrangement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQu26ccNJY98WW_cm0ZvFcplTsWMWdMEYmc80z4GJUCRc2_Rqydv_fy43exsfMHxb9aeJULnQt1m2NAQUVCjTyVIZKYF0QrUb5UrrezYtZmgwZWB0JTaz72Hp-rxFc_Jl1TEazzOmc4IzkI7XsMUWBgBJuzQ1R-UKmLg7EWyIDCiYuvnNId_5kS5BlARi5wVzInHeWwgBvWhZj5YVqskGc3SOMLa3S6-pUYvCFDHwTbzSq2WOW1Cbl_A">
+</div>
+<div class="order-2 space-y-8 md:pl-12">
+<div class="flex items-center gap-4">
+<div class="w-8 h-[2px] bg-accent-yellow"></div>
+<h3 class="font-headline-md text-headline-md text-warm-cream uppercase">CUSTOM<br>FURNITURE</h3>
+</div>
+<p class="font-body-md text-body-md text-surface-variant uppercase leading-loose max-w-md">
+                            WE CREATE CUSTOM-MADE FURNITURE, DESIGNED SPECIFICALLY TO FIT THE SPACE AND STYLE OF EACH PROJECT. OUR SKILLED CRAFTSMEN HANDLE THE MANUFACTURING OF EACH PIECE USING THE HIGHEST QUALITY MATERIALS AND CUTTING-EDGE FABRICATION TECHNIQUES, ENSURING DURABILITY AND EXCEPTIONAL AESTHETICS.
+                        </p>
+<a class="inline-flex items-center gap-2 border border-primary-container text-primary-container rounded-full px-8 py-3 font-nav-link text-nav-link uppercase hover:bg-primary-container hover:text-deep-charcoal transition-colors duration-300" href="#">
+                            LEARN MORE <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="section-divider"></div>
+<!-- Service 3 -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="order-2 md:order-1 space-y-8 md:pr-12">
+<div class="flex items-center gap-4">
+<div class="w-8 h-[2px] bg-accent-yellow"></div>
+<h3 class="font-headline-md text-headline-md text-warm-cream uppercase">REAL ESTATE<br>PROJECT DESIGN</h3>
+</div>
+<p class="font-body-md text-body-md text-surface-variant uppercase leading-loose max-w-md">
+                            WE PROVIDE INTERIOR DESIGN SERVICES FOR REAL ESTATE PROJECTS, INCLUDING RESIDENTIAL AND COMMERCIAL DEVELOPMENTS. WE COLLABORATE WITH ARCHITECTS, DEVELOPERS, AND OTHER INDUSTRY PROFESSIONALS TO CREATE INTERIOR DESIGNS THAT ENHANCE THE ARCHITECTURE AND MAXIMIZE THE APPEAL AND FUNCTIONALITY OF EACH PROPERTY.
+                        </p>
+<a class="inline-flex items-center gap-2 border border-primary-container text-primary-container rounded-full px-8 py-3 font-nav-link text-nav-link uppercase hover:bg-primary-container hover:text-deep-charcoal transition-colors duration-300" href="#">
+                            LEARN MORE <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="order-1 md:order-2">
+<img alt="Modern high-rise residential building with geometric yellow accents." class="w-full h-auto object-cover aspect-[4/5]" data-alt="An exterior view of a striking, modern high-rise residential building. The architecture features an innovative geometric facade with distinct, protruding cube-like balconies, accented in bright yellow against a sleek grey background. Large glass windows reflect the sky. The image emphasizes cutting-edge real estate design and contemporary urban living aesthetics." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFZLIUFEHcMKp8lsiW-sjj9b7ae5sXgLWVBkreXhsm_oUe7ewixrx71nK_WlwqB63U_227AiL-x62wtwp7okza7ZDkHkTkCPgP1WefePZC53BW_kVfKEqEGjqaD8bFveqs5WZOCmeKd7Mhuwx6AhzOdaOdzcv1a8Qp-Ec1Y5jqfbB-2ZdjIZcfYNKMbIVPmzU2OssZ8M44qAUH5Ql5s_3Dn2F9AJzBfqNh0pXTjyypDj2XVcnOpqiqtw">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-background text-primary px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto border-t border-primary-container/30 rounded-none">
+<div class="text-center mb-32">
+<h2 class="font-display-hero-mobile md:font-display-hero text-display-hero-mobile md:text-display-hero flex items-center justify-center gap-8 text-primary">
+                CONTACT
+                <span class="bg-primary-container text-deep-charcoal rounded-full w-24 h-24 flex items-center justify-center hover:bg-accent-yellow transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-4xl">arrow_forward</span>
+</span>
+                US
+            </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-16">
+<div class="space-y-6">
+<h4 class="font-nav-link text-nav-link uppercase tracking-widest text-on-surface-variant font-bold">QUICK LINKS</h4>
+<ul class="space-y-4">
+<li class=""><a class="font-body-md text-body-md uppercase hover:text-primary-container transition-colors" href="#">HOME</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase hover:text-primary-container transition-colors" href="#">SERVICES</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase hover:text-primary-container transition-colors" href="#">PRODUCTS</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase hover:text-primary-container transition-colors" href="#">PORTFOLIO</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase hover:text-primary-container transition-colors" href="#">ABOUT</a></li>
+</ul>
+</div>
+<div class="space-y-6">
+<h4 class="font-nav-link text-nav-link uppercase tracking-widest text-on-surface-variant font-bold">FOLLOW US</h4>
+<ul class="space-y-4">
+<li class=""><a class="font-body-md text-body-md uppercase hover:text-primary-container transition-colors" href="#">FACEBOOK</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase hover:text-primary-container transition-colors" href="#">INSTAGRAM</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase hover:text-primary-container transition-colors" href="#">TWITTER</a></li>
+<li class=""><a class="font-body-md text-body-md uppercase hover:text-primary-container transition-colors" href="#">LINKEDIN</a></li>
+</ul>
+</div>
+<div class="space-y-6 md:col-span-2">
+<h4 class="font-nav-link text-nav-link uppercase tracking-widest text-on-surface-variant font-bold">NEWSLETTER</h4>
+<form class="flex items-end gap-4 border-b border-primary-container pb-2 group">
+<input class="bg-transparent border-none outline-none flex-grow font-body-md text-body-md uppercase placeholder:text-outline focus:ring-0 px-0 text-primary" placeholder="ENTER YOUR EMAIL" type="email">
+<button class="text-primary-container group-hover:text-accent-yellow transition-colors" type="submit">
+<span class="material-symbols-outlined">send</span>
+</button>
+</form>
+</div>
+</div>
+<div class="flex justify-between items-center mt-16 pt-8 border-t border-primary-container/30">
+<p class="font-caption text-caption text-on-surface-variant uppercase">
+                © 2024 IR INTERIOR DESIGN. ALL RIGHTS RESERVED.
+            </p>
+<button class="w-16 h-16 rounded-full border border-primary-container text-primary-container flex items-center justify-center hover:bg-accent-yellow hover:text-deep-charcoal hover:border-accent-yellow transition-colors" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+<span class="material-symbols-outlined">arrow_upward</span>
+</button>
+</div>
+</footer>
+
+
+</body></html>
